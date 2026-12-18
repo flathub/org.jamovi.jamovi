@@ -99,8 +99,8 @@ modules:
     build-options: {}
     sources:
       - type: archive
-        url: https://cran.r-project.org/src/base/R-4/R-4.6.0.tar.gz
-        sha512: 109d0141389583cc27e3e810e3cc029709e695cc411932564d9e88898a750ff8c1fae00abb3ab9714d85e591960aca81cd3da9cdfa07a7d810cd0a7be03ddeb1
+        url: https://cran.r-project.org/src/base/R-4/R-4.6.2.tar.gz
+        sha512: 6c6e5f14bb8b40290e24ad804666b18accc3bd63b240b2ffa872d4747474b967fa35fd1e9081c3eb6312730d5fd6340d59cfdd095badba2b07d5075034f7da1e
     cleanup:
       - /app/lib/R/doc
 
