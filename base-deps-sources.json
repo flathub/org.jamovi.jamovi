@@ -1,566 +1,572 @@
 [
     {
         "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/R6_2.6.1.tar.gz",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/R6_2.6.1.tar.gz",
         "sha512": "c88c389c23b93288038a62f1109cb209f65c2988c45960273ba9047f9e2c4a7e1e1305e9401987a00d2b57a51d242024105157f39870cbebe5dde449a5962c1a",
         "dest": "000_R6.Rpkg"
     },
     {
         "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/RColorBrewer_1.1-3.tar.gz",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/RColorBrewer_1.1-3.tar.gz",
         "sha512": "36a53237ec978c600c53a4702ba087425e63fd4e9b5318897bb9e4c8c1f6bd5c0308e74768cf5e14891983d21390429e800fc005bfe166123372c85a4a548927",
         "dest": "001_RColorBrewer.Rpkg"
     },
     {
         "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/backports_1.5.1.tar.gz",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/backports_1.5.1.tar.gz",
         "sha512": "0eab6a55c173f969040e793503389a01ce635f5eacf2deed666aef633b6638d6de776935256820e54e1306a58f8a1e1bf8c288f97615e805b860d61dd4af840b",
         "dest": "002_backports.Rpkg"
     },
     {
         "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/base64enc_0.1-6.tar.gz",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/base64enc_0.1-6.tar.gz",
         "sha512": "459b9f8a67695e0449c26732253a51affb5895b07c16306d5f9ef450fe8e6f7eecbe870a7311c2c11aba5711118bffd9ff4de1dc6023c70b7f8681fde349912b",
         "dest": "003_base64enc.Rpkg"
     },
     {
         "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/brio_1.1.5.tar.gz",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/brio_1.1.5.tar.gz",
         "sha512": "551191fcb433d2adc4e3770b85f8845fde4d5c0c127f0e2c8cd63730b09cf1143805a269aaa3d19869339d79f0e7fa22fa1080f3815ba920c59e7850a3f8c767",
         "dest": "004_brio.Rpkg"
     },
     {
         "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/cpp11_0.5.5.tar.gz",
-        "sha512": "6c7868e0e5e002e612f96453b9825babfc738b914e242ba4a740cf6ce0e38621402e6da61b88084bf77d77446352d39665708a054b138d21ece33786d9ad93aa",
-        "dest": "005_cpp11.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/curl_7.1.0.tar.gz",
-        "sha512": "ae7cd9291965870ec3511b264970881c0005360c22d4682289dd3ac83980fc7cf29666eb73fa9e247384ec44f74edc7eb617f0a8c237613b0d7400431aed83a5",
-        "dest": "006_curl.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/devEMF_4.5-1.tar.gz",
-        "sha512": "8ad43119401cc1cf4b2e6a9427ddec4d3e071179597f0799ccf3ebd6fa9171d85e5b56467c0b2ac8adb912799ff056631a34e53bc8792ceba4f8a30f5be149fc",
-        "dest": "007_devEMF.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/evaluate_1.0.5.tar.gz",
-        "sha512": "4702344af9730584bb6478be5a0c05a80ce191068c44cfab588bfa912d6d09266131f7818af460f5dfa3dcad2a67dc50c7a80f642f0256a7440be6b425b61c30",
-        "dest": "008_evaluate.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/farver_2.1.2.tar.gz",
-        "sha512": "92ff611373c5ded4a7e8685de75c361cfc23f39d661246e7e2a03f21be79fbd41cda8e6e7069dfba66f14b2cc78fd1d7eaebf927a5e35757733c42ff6d5bd100",
-        "dest": "009_farver.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/fastmap_1.2.0.tar.gz",
-        "sha512": "38787c474463ee530f291244ec3e1f8b6b1b519871eda25cfe56c703a582a955c97cb3cc142a92a8cead28c897d779d32efad362222d5d3cb1728792bcab88a7",
-        "dest": "010_fastmap.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/fontBitstreamVera_0.1.1.tar.gz",
-        "sha512": "50fb3af845c82a85ede5aa2dbcbd5bdb26fa1f8749d99587cdcb780cdc7b60e4e901a31ccce535ed3fe71120e6f1def635324620093c46d0a0c2e4e0a8497130",
-        "dest": "011_fontBitstreamVera.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/fontLiberation_0.1.0.tar.gz",
-        "sha512": "4fdbd4b83d1967134a0ad0bdcb6da0b2e58ead3991cd67ee44bfe35e4e2f33357bd0f67a5494bbee46fe05346ed8c80bab44ec1c0967d73ea238db543cd7e272",
-        "dest": "012_fontLiberation.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/magrittr_2.0.5.tar.gz",
-        "sha512": "83f38905cc50c09a99820037570702281f06ee80fbe02d6197b6648faddebbdd74e9acb3b69b76bd3c923ce57589919c325c4c24531059f9e252abfce8f7c293",
-        "dest": "013_magrittr.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/praise_1.0.0.tar.gz",
-        "sha512": "a845178cac442608686df3111f2f985b2fe740287bc1367fb74aa9506a5c42a48bf64d1c44f30c9a38766123d6c9c033ae7b74d130dbae4341662646b39ee1c2",
-        "dest": "014_praise.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/rappdirs_0.3.4.tar.gz",
-        "sha512": "6a8d9937ad20b5a1a864c5e99a739e4e5cf170159a4d9242de5d9765ecc5c7e207238909bdac22c64be6f43a9e608390ce174ade955a27f84c111ed98793c0d2",
-        "dest": "015_rappdirs.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/rprojroot_2.1.1.tar.gz",
-        "sha512": "7ea5b4dfee7a74ccd8b8e6ab3d8351625a1123451c182f4f52916f909f6f831a089464b446e25be61537acfa3566e791dfc5bf3d09002d63aedb8990beded13d",
-        "dest": "016_rprojroot.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/sys_3.4.3.tar.gz",
-        "sha512": "55c7f4a5b70043a53d6e75577084e785ba5726a7976bed2b184ae78490cb33b112098c6ea5c46dc0f7eedafd5d4f0f23536bb3b164a4ce4df835a62509c5f785",
-        "dest": "017_sys.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/utf8_1.2.6.tar.gz",
-        "sha512": "fd323b25b74cb4b8716b7e603a61a8a80de3be893af321f7efc5f2bbc7ccf93347c0270bda7715393f5a34aaa46b97e998813c563ad35e2f89ab2f802c29d320",
-        "dest": "018_utf8.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/uuid_1.2-2.tar.gz",
-        "sha512": "06dce9d679c4a6d1c2faf8582351f5503d2dbcc3e127e8552edb702e7482d622e0dabbc388eecc302bdcf8ef39c3c41924af189718046a5b42f6fe5857fa6968",
-        "dest": "019_uuid.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/viridisLite_0.4.3.tar.gz",
-        "sha512": "881797c32136a904581b015db9a2c44ba5de152654b110bba0287817ad68042fd3e2a9d6b9e2aa8d0269b120c2776cd0204fb0b921b5e01a83c9a81b951ea050",
-        "dest": "020_viridisLite.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/yaml_2.3.12.tar.gz",
-        "sha512": "54c2b28951e4dc9e813e777e01b9e2e1085a80c78db2f165b692b0b4f83cd0693390e9335307451959ed40f8bc2b63895a21788421919e9703c667f0c756ec6a",
-        "dest": "021_yaml.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/zip_2.3.3.tar.gz",
-        "sha512": "c6c8a309540933a745529affcb032609b767473370d218ac3aa9364944fb84f007a2db12238074021c6a9692485270ab4fc38d28fdc4ae94eb964018f78656fa",
-        "dest": "022_zip.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/Rcpp_1.1.1-1.1.tar.gz",
-        "sha512": "ddacc6a3fccae13b8549360756b5dfe4ff7ba2eb01217ea3d34c277197f4f90becfc4ea498752752e6699372a79bbea6a8cb598897550ea10e03cba25cb48b95",
-        "dest": "023_Rcpp.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/S7_0.2.2.tar.gz",
-        "sha512": "0f260da8356fc49e75f33d1a183d0707f1f76e4a76f5147eb787cea5488a53d0959ff9caeeb2c60b324b35b1a8f7f943b8527bf0f612fa48d955a7896632ae4c",
-        "dest": "024_S7.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/askpass_1.2.1.tar.gz",
-        "sha512": "235c9adf8aad9f1efe1f372c7c5c92c7e93f69072d055ea8ed78fd768f048b5f80e7fbea0a5bc0eeea77013acf0e92483bbed0dd208e2f4d9adaaa1348416def",
-        "dest": "025_askpass.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/cli_3.6.6.tar.gz",
-        "sha512": "040944b4cabb1e838a4b43142c83bc3fe721a34b8d3b9ff25ac806ccb14c91925c289b46533e5d336084d86ce5b673a39297b9fe68b7198fc2aeb3c6158162e5",
-        "dest": "026_cli.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/crayon_1.5.3.tar.gz",
-        "sha512": "49242b0e40bfa9d56aff3ca163dcaa0b1b4d8f8d71093e9060ba7416751bc30fb695ad36247ba3e3c895acbba103ebd8179f3e9b6ceda691c872bc56d71f110b",
-        "dest": "027_crayon.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/data.table_1.18.4.tar.gz",
-        "sha512": "79502dd5a2bae2e34bd13964df405d59214e7d1d99e2a32ee43964480669c4ff8aa11b11a309acfa34c57c749dc2fac884da7e1bbe1fa89f6351618f8dbbb7ac",
-        "dest": "028_data.table.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/digest_0.6.39.tar.gz",
-        "sha512": "0523410956fc43ad68ac339621f7bc526e2075c8e6ee24c68027e9f625d90200da8724dab7e9558c2d38fbcd1a198b27387d74aa5525e7267b0c6e6d3c638e82",
-        "dest": "029_digest.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/fontquiver_0.2.1.tar.gz",
-        "sha512": "a6b21d9e7134d89859b43b1bd6e92c040e38d1cd2184decc7e8897442f8f9c209c77c19041d533972a16c9e9d7d5c6cebb47d682f5555a872ab95bc2fca8a614",
-        "dest": "030_fontquiver.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/fs_2.1.0.tar.gz",
-        "sha512": "8f3fb2ba5788c7b406225c682b4145f318de02c420f7c149c5ad6494314780037800e7707c89ff67449e596d6e2328adc0f78d1208909143b240a445eeaac509",
-        "dest": "031_fs.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/generics_0.1.4.tar.gz",
-        "sha512": "8e9fad26dc84d93e0f4aa9789010cb507be2ab629ea3633d7bc8ffc4bda741d3f13ec182b66176217eaff251f15ca7481bc30aaa0f46456401634366d9f22b80",
-        "dest": "032_generics.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/glue_1.8.1.tar.gz",
-        "sha512": "a1f8627f46f0aec4c1f3e5c1f77fa81af02afcc76135684ec2052e9d6c1c42f3c0424f4690af9bec1c0d71d60d2d6d247e78f0967c019ababfcf3b62448e41d2",
-        "dest": "033_glue.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/jsonlite_2.0.0.tar.gz",
-        "sha512": "c5349d17d7293ec9082a149756d205055f43305ab0b016dd70e22e2d057dd73e01ac3579327d3beeaec197753b17d5301eabd3f8e355931f1ba75a66a17b7887",
-        "dest": "034_jsonlite.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/labeling_0.4.3.tar.gz",
-        "sha512": "11d6b8cbf530b76caad09c6125960a361db456aaaa7147d12f4b87c74803e19a5cd9a72e581540f02599b418c5c00104720862b1a59ec68c324ca7c5313f2c2d",
-        "dest": "035_labeling.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/mime_0.13.tar.gz",
-        "sha512": "07806c091b00b89c7b0d4ae156d85c41fbec2938e76c57f326fdb3218d0560461581a19d15de9561082886be29b164db60fe180e0f9d31acd647bf4538af9f3f",
-        "dest": "036_mime.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/pkgconfig_2.0.3.tar.gz",
-        "sha512": "cfd62d0ecca64c5def16aaa313720d2eee558898d5b69dba4a2c378a44d46a04ec587f10fc352cc5ea0f9aed89abe08a05d645da24e4a2e17f9902f797ca3e81",
-        "dest": "037_pkgconfig.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/ps_1.9.3.tar.gz",
-        "sha512": "a597d02663f56c5a205c93176fa165357d7e5fe091154f9f3795bf42a733285d8d3b335efb55f39d07955335100362194dc0183d32da7243403e36f7e8c525fe",
-        "dest": "038_ps.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/remotes_2.5.0.tar.gz",
-        "sha512": "9ab8dff119bd30cde8ad650b1a0ab4deaa94015110ccbe20e8b1d8ff79cfe4e5ee5910b19df953839bef653975dcd3ceea84416f5b8b1313bfd91468a6cf575a",
-        "dest": "039_remotes.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/rlang_1.2.0.tar.gz",
-        "sha512": "de647356cb88376c996765f7a3e68b8b5256e493bcfa4b5f8b64ec96edc7ad052b99a4339f4fdf9c52547f26a8640f7c20e2d68a2725deb7a4b060b8f9448330",
-        "dest": "040_rlang.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/stargazer_5.2.3.tar.gz",
-        "sha512": "b83a58b74af0c7a305a206e9629ec54d18f7cafbb6847a9f91651234af1c36fd9d100940e2902865193ef31458f3db7fe180c5b594c04c6b2eaca1d1dc27ca24",
-        "dest": "041_stargazer.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/stringi_1.8.7.tar.gz",
-        "sha512": "10b3d79673664348f2dbe370cea1e33c40fd830e89a9e0b0078b20b7fdde5a6332c37b93a0da17a58ed782689eb4c9714437d094a9f5015e35e7522a56485745",
-        "dest": "042_stringi.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/withr_3.0.2.tar.gz",
-        "sha512": "275399350256e26148bf20bcd41a33e6392b63621210a0209b10ff62d6622c83dbd267978128fafd6413199bf2c90a19306eff309671680aa78f0980e7662d7c",
-        "dest": "043_withr.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/xfun_0.57.tar.gz",
-        "sha512": "4c271ff34a1a14cfa37d3e301fcb4275856f9b3d92afffce893fa3a6ec022bde05bd0e8957d367503af6d655c3ee17c7f5775138109e83dd9e04897c5aa7e9ea",
-        "dest": "044_xfun.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/xtable_1.8-8.tar.gz",
-        "sha512": "058bdd72a38eee5b17f26ab96f723e1df669973d8082980b20389b68a394b4c1ce4236813e2419695d65f28c659752ea2372a191a83601a317b5262936c0187d",
-        "dest": "045_xtable.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/RInside_0.2.19.tar.gz",
-        "sha512": "2557ef01f44c06401952c2089bdc4b2f3f53540573c3471d1c3bb022f79efcd3a7e92fb7f6c4ec5e2aa6f1d99fa62c00dba0426870a4bea24d6d039c13157a4b",
-        "dest": "046_RInside.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/RProtoBuf_0.4.27.tar.gz",
-        "sha512": "8c32b7e3b81f27a3c562564d64eab5d1edbcd35ba8a7b297c06e6193c2c259a9bddd2b9d38b5e4c9f237831148439fd6e836713ff70970e0d20663ef7f53ddce",
-        "dest": "047_RProtoBuf.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/cachem_1.1.0.tar.gz",
-        "sha512": "6175123a43a9707dfb14b7e00dc09696c00713ded2c400ac1a5f0e4bfe8ae07cfa06e9714e197d7a58e5ce1ab3a46f00b3abf5aa05e0a7d93d23ccb6802c89f8",
-        "dest": "048_cachem.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/desc_1.4.3.tar.gz",
-        "sha512": "c2e063a45e4fd794265db1ee455a0dce89510ae90009009171a60abcd3f7e6ead69b6bf8f45eb7e4d2f83a5a14ca48df27108cdacadd1c37f641c89e9e18afcc",
-        "dest": "049_desc.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/diffobj_0.3.6.tar.gz",
-        "sha512": "abd6bc428c87fcf16a8c3d38688143b5ea806271be3e78a065d9331e62a28d4f80016b62fd60ae3bdeda8a51850ac2f9b88154219f9f3ec6eca0356a0b4ae754",
-        "dest": "050_diffobj.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/highr_0.12.tar.gz",
-        "sha512": "b82041d9b0546bee23dffbd2225c110013b907a616cfb4719003f54eb1aceb5cf8ed1eecc4696fda143d57c698a725631956c51b3b0d1a451f02286e5bbe2b01",
-        "dest": "051_highr.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/htmltools_0.5.9.tar.gz",
-        "sha512": "c26d0c12ddff23eb8edfcf188a9b16d0866b765ce8e713764b7ce54ff1ad49405dbad6fb1dccd20084076225337fb9051cfd39acb00e3e3a9e9005b11a64c20f",
-        "dest": "052_htmltools.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/isoband_0.3.0.tar.gz",
-        "sha512": "f6686cb70f9e6af858e96697e100843334a7fb2d7d0cfc58d5f48036311648cf369875bf5b3aaab7a841e1f98cfe6e5f0db1de7e1f45018140a960887e39e98a",
-        "dest": "053_isoband.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/lifecycle_1.0.5.tar.gz",
-        "sha512": "e26085bcd8f7b8483b1cf20242508b0caf5952e933546e9f05f99cdcb8fc777b2256dd58476fcbd2946ff2f6674bbf1574586634341a46777b4d0e59ef6ccb14",
-        "dest": "054_lifecycle.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/openssl_2.4.0.tar.gz",
-        "sha512": "7abd75a37a3b62fb932268242793b3456939515f4f586e45e4f6a5b2b39dc3bd33d2b35c1d87b2752c69c98090e182a1f711593e1a7024f2a8715327f19b0505",
-        "dest": "055_openssl.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/openxlsx_4.2.8.1.tar.gz",
-        "sha512": "d878cbbb1598f5beae42abe9f68f6f0ff25c222bd6ddc5bf35ce0d03d77fbab60e649f86562a78ffb3a400c50becb84f2628150c39938847368b46073f443133",
-        "dest": "056_openxlsx.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/processx_3.9.0.tar.gz",
-        "sha512": "88d3b8e9b07a6f5c58808159ff2fa449e7aabacaa1c6d6fc3e524a28a26b5afc080bf793a42d93bc6b005a5114bc551acf664dd33a140dac3aa72f47f2d3664f",
-        "dest": "057_processx.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/tinytex_0.59.tar.gz",
-        "sha512": "abb31a11b48d49393094ee6b5b878f699612bc49286bc9ac3eabdaa06628c5ca1fe831ba77c9f5cb24c9bd3e4c6675051a3d15109548c29d85e8230ce5f4d970",
-        "dest": "058_tinytex.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/xml2_1.5.2.tar.gz",
-        "sha512": "e6ebe9692686c7bcbc78c1a19c058ca028a017366d2148d6be2e8487ae4ffcaa0515292cbefac527308521cd92832f649d519203fa4aaad7388351be99102540",
-        "dest": "059_xml2.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/callr_3.7.6.tar.gz",
-        "sha512": "9c20a37c871b3f8eaffa8c7a4f1da6842f0b566def704ab3857dd629f98282de623dfbc2728f40999ffdf63fa666930d6ded7b36fdd2645fd3e229b20e540265",
-        "dest": "060_callr.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/fontawesome_0.5.3.tar.gz",
-        "sha512": "a0ca9bae027ee50dd2cf6195ada99c755eb8152f93bd1faacc63d312908232bf78e7da8aae94a6410e216b73b16c38d5ee36c50d9af6d24575d9a2ce2c717f0d",
-        "dest": "061_fontawesome.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/gtable_0.3.6.tar.gz",
-        "sha512": "8cd6e1f0f9034839885ce115deb6a868803b4006dc24dc70aa23b7a382ad6ba886a20ba6d5a3ac2d89ace248d33f8c138b8ce407b2a1d1bd741318b227dbc00f",
-        "dest": "062_gtable.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/jquerylib_0.1.4.tar.gz",
-        "sha512": "ea537b5a5b15c9f4334e17240fd33734c5ffe9083a913a9248ccc03a617fa2b67b6a1858c886aff3b8a70dbe8e81bac8a550906b851b5309a9363118a20277f1",
-        "dest": "063_jquerylib.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/knitr_1.51.tar.gz",
-        "sha512": "2b9ea97c5a9cf0ee8e75bd1e9ba459dbbd9d412b0df7d1fe388661f137c377b3fa3048a1ff88910392e8b5f0864a78382d3230cf87df8cfefc8d1d46be43ef82",
-        "dest": "064_knitr.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/memoise_2.0.1.tar.gz",
-        "sha512": "4a4548fbee29404a11217d25b9db095241de11eab0b864a4c330e976ab8517013b39f3c472f58b7f432a6f91f0bd7c7e6a74651d1ee6b4b6fa27a3f870f33473",
-        "dest": "065_memoise.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/sass_0.4.10.tar.gz",
-        "sha512": "e1be92dacc7822da7964d019b32cc82379ebb7d6cb9041a89700de468d11ebe99ae89db09fde6a6663e50465a2b6cf03e2f357c89b548a374f9d84a179856208",
-        "dest": "066_sass.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/scales_1.4.0.tar.gz",
-        "sha512": "ca9383a8b2f87e0b42ae60151352f732ef3bb611efbb55cfe9694b5624b048d00b796549e84dc0ad28212021a6d0a2cab8f5ac1d3706e2febc6756169aef9bf8",
-        "dest": "067_scales.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/systemfonts_1.3.2.tar.gz",
-        "sha512": "332a430abf7f24dee11943786cd1e4dc157525959a7ce179dc7d037e36b9643ee84ed6224eaa7e80cd2979fb100b70e8769aa24d8a48f077bd1ff6aff7008ae3",
-        "dest": "068_systemfonts.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/vctrs_0.7.3.tar.gz",
-        "sha512": "beebd7b237d83b56f2138610647bf3479f76c7a1384335e120351c62c8db146c81c72fa8a519c31d0137d0be156d25993191452c8fffd9ed79d4db919846e488",
-        "dest": "069_vctrs.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/waldo_0.6.2.tar.gz",
-        "sha512": "4ef465ce185f01ebfe0c2446977498662138feb45ab2dab5352f30a0c619b0097bd3c254b50f300cea4e7b78fe78176b068b9c7420b50de6bb87946b23d0b890",
-        "dest": "070_waldo.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/bslib_0.10.0.tar.gz",
-        "sha512": "f554647c33b14be8dd249ae3142c26285706c7cd8b9675a6b2535fc2c481c74a44ac7ff1a2d10163da1afa9568040f49ebda218e7ee4429364c444e18bf8ab68",
-        "dest": "071_bslib.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/gdtools_0.5.0.tar.gz",
-        "sha512": "44e5c4d774df44f77a5ce7d9cec5f410025671d4d85c06ef354ebe3169b5bcf27843254a257091cb5e611a4cc58c70d3a58fda1e18e5c42ea022bf0c88668187",
-        "dest": "072_gdtools.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/ggplot2_4.0.3.tar.gz",
-        "sha512": "b5761f69f3715c8b9e3930765762cae5d094603ee0577b9446218fd306a21ba664fe62f492f680ec973b816c618014fb8045c2b70222414f9755f7a92729c745",
-        "dest": "073_ggplot2.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/pillar_1.11.1.tar.gz",
-        "sha512": "5d575b6d03c687665c2191fc3a3db53f61cfb1dc2b551870803d490d5bed924188ccb5b45af0a49e7ac014c3e99de613a405273f4a61e40e69e14f11aa6ad691",
-        "dest": "074_pillar.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/pkgbuild_1.4.8.tar.gz",
-        "sha512": "fba41bfca7014497913eb1ddd125fa9d815f721f80205515d8c6e41adca4a7c0381fd0425786db0a8527223e4c4719e7a90da9437056a4f98d27f7a97c4eaf86",
-        "dest": "075_pkgbuild.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/purrr_1.2.2.tar.gz",
-        "sha512": "294c7f7b335f399dbc2bdc06dcf2204378564181ca92a6af8afd25023b345ff6cc8f471d401ce5c7007d9a0b612835699bccbe5e3729008dd1b0a13f3ff8c09b",
-        "dest": "076_purrr.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/stringr_1.6.0.tar.gz",
-        "sha512": "c151b8a3ed24e390518f5d2da3302ff0410720ec78f3af221336a6eae0295469dfe778ca9f86ab1faf273db7584d936c8bba0327f92ece0df892e9c7c3ff56e5",
-        "dest": "077_stringr.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/textshaping_1.0.5.tar.gz",
-        "sha512": "2ea50e1e53c6138a4f3a71fa35a85c9a77f387fbfb01f18cf3638fd00d5ba733fe11ac0926056a926c2c1eeda7eecf5472ee599bde99c98c7551392819d3fde2",
-        "dest": "078_textshaping.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/tidyselect_1.2.1.tar.gz",
-        "sha512": "c2b9e01f74323ca2c08da067265936df1b1e48f8b0ce900c11ab8847e0bfbc68de3398ce4d35d362be92940737c133da6b6271281c1f99f1666f808534a77dcc",
-        "dest": "079_tidyselect.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/pkgload_1.5.2.tar.gz",
-        "sha512": "82c22c8da40906bcadb2ac49705eb6e1672b835d46e521c8911b9b7e6f5cfefd25e1f21481e3a69c4fbba42f9f0a96cb85e3251deed3f27aa9a42ce8f3206be7",
-        "dest": "080_pkgload.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/ragg_1.5.2.tar.gz",
-        "sha512": "94e08f6545f1b88f07db48740ea1ca1631a31ab04bb76e01301a084ec0ed0209f79e0ec6cdf126f13eae16f33a1654f3eb89451d92bceccd745dc9d070edd206",
-        "dest": "081_ragg.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/rmarkdown_2.31.tar.gz",
-        "sha512": "06ec6db9192a2ec61584c1c14f2697cda5cc08c0447f0a132a7283a753fde5011cb0f5cabd3c781014d77b938f3be7862ef59056fcc9c91a2d01c0d098c8ebd0",
-        "dest": "082_rmarkdown.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/tibble_3.3.1.tar.gz",
-        "sha512": "4ce684ba6198b024290a8c8a6362617f4a6ee85ce457189dbe38d159700d5b297cd30edd3fc97d4f73adff35e871f6b3c11213526f5a51c8a11752bce82996b0",
-        "dest": "083_tibble.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/dplyr_1.2.1.tar.gz",
-        "sha512": "2364705530d9f3715a06ee2d8dd41718dd495d5d554f3c3e06502f60eb345e182a1a4126814aaac8ac9144a5ced62ffd8e53ada47ff56031bcd3987f1a3c43b5",
-        "dest": "084_dplyr.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/testthat_3.3.2.tar.gz",
-        "sha512": "d7d085bf9b38a4cbc01f81b2a0dcde118c041070cee9ba80800d0164d3132de73c8debf92aa56399d6f89cb5ff9ffa1efed4fbc83a9712041ac3e6128c96e7d2",
-        "dest": "085_testthat.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/tidyr_1.3.2.tar.gz",
-        "sha512": "03480a20a1974693dcec9a7dd9f6337a059e6800302c0e15d9810209788a30320347bc2a5e58de8152117fa2e90ce60c0d5608f27c59be19d6f8b8318df09591",
-        "dest": "086_tidyr.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/broom_1.0.12.tar.gz",
-        "sha512": "89bdac4b00c3cd3192896a68606ec734b055593f308e86095f557b5606473b68eaafe88bda1da64d526507a159db3134d640f4db225c646f412b9e9ba1a218e9",
-        "dest": "087_broom.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/officer_0.7.4.tar.gz",
-        "sha512": "a296612e7579a6728f446c781ade9b44d49cc287c2aa52629772c64ba3fdcafb30c1ee70c10249806ca8bace48159d08ca2eb6209c322c686a65e4c6fc212201",
-        "dest": "088_officer.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/flextable_0.9.11.tar.gz",
-        "sha512": "021d708d999334d100ae883391cbb5b495636c24f51e739c95321d81d7f6993abc93ec27a44eff6a26a9d418408542909cc29352d1377c62ce076bbf99a95267",
-        "dest": "089_flextable.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/rvg_0.4.2.tar.gz",
-        "sha512": "d9995c95c85dc0669477e3b29e86b9c0647dd5b574b70f2713105e0cc8a4217469ed6c8639115beffa770eba6c4aed10af043e125ed33ed058855c8d9971d1e4",
-        "dest": "090_rvg.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/export_0.3.2.tar.gz",
-        "sha512": "0308e489bf8800eddc182c3eaf244c436b4fa659581f041d168c1c4b7ba25e6f003d900029054fb4a58448230f95715a5e317d45dcad728da3259fad3139c3ba",
-        "dest": "091_export.Rpkg"
-    },
-    {
-        "type": "archive",
-        "url": "https://packagemanager.posit.co/cran/2026-05-11/src/contrib/commonmark_2.0.0.tar.gz",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/commonmark_2.0.0.tar.gz",
         "sha512": "8ac2abafc448b989aa3cebfba872daadc4d5639a03c9a427bc23eddba5b047962de8d1ab0b47e5195a9f76c5d7efaa074d25d74760d752ee38d7377b8bd3aa1e",
-        "dest": "092_commonmark.Rpkg"
+        "dest": "005_commonmark.Rpkg"
     },
     {
         "type": "archive",
-        "url": "https://github.com/sjentsch/jmvReadWrite/archive/dcc7ecc5772d24c33ddbe7852a2bd6934bdf7635.zip",
-        "sha512": "24f9d7533c3e1480ecd476ad3ac1463c4400ff7cb6efcf3b6bbda2b5247b8c4fd7fdcd58fe7eb4c5f88a0e837e02cbdfae501f67eeb75eeb4f9b486cc031ff7d",
-        "dest": "999_jmvReadWrite.Rpkg"
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/cpp11_0.5.5.tar.gz",
+        "sha512": "6c7868e0e5e002e612f96453b9825babfc738b914e242ba4a740cf6ce0e38621402e6da61b88084bf77d77446352d39665708a054b138d21ece33786d9ad93aa",
+        "dest": "006_cpp11.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/curl_8.3.0.tar.gz",
+        "sha512": "6b95022c846ffa3396b71abc6a74b21b8c084b2f9a54fd7b894913698e0343559f86a8d5cdae96a41e7bcea6588281b6832034c4c0b9d86b80d061bfed1548c8",
+        "dest": "007_curl.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/devEMF_4.6.tar.gz",
+        "sha512": "cfd82fa751999336b61048f424b759fa04b99929f1e5c1020a7cbbf22750d1f353f0d0fc926c59e0c4da9225e3c22584ce180b7a821aae93dfe5e308322b97ce",
+        "dest": "008_devEMF.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/evaluate_1.0.5.tar.gz",
+        "sha512": "4702344af9730584bb6478be5a0c05a80ce191068c44cfab588bfa912d6d09266131f7818af460f5dfa3dcad2a67dc50c7a80f642f0256a7440be6b425b61c30",
+        "dest": "009_evaluate.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/farver_2.1.2.tar.gz",
+        "sha512": "92ff611373c5ded4a7e8685de75c361cfc23f39d661246e7e2a03f21be79fbd41cda8e6e7069dfba66f14b2cc78fd1d7eaebf927a5e35757733c42ff6d5bd100",
+        "dest": "010_farver.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/fastmap_1.2.0.tar.gz",
+        "sha512": "38787c474463ee530f291244ec3e1f8b6b1b519871eda25cfe56c703a582a955c97cb3cc142a92a8cead28c897d779d32efad362222d5d3cb1728792bcab88a7",
+        "dest": "011_fastmap.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/fontBitstreamVera_0.1.1.tar.gz",
+        "sha512": "50fb3af845c82a85ede5aa2dbcbd5bdb26fa1f8749d99587cdcb780cdc7b60e4e901a31ccce535ed3fe71120e6f1def635324620093c46d0a0c2e4e0a8497130",
+        "dest": "012_fontBitstreamVera.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/fontLiberation_0.1.0.tar.gz",
+        "sha512": "4fdbd4b83d1967134a0ad0bdcb6da0b2e58ead3991cd67ee44bfe35e4e2f33357bd0f67a5494bbee46fe05346ed8c80bab44ec1c0967d73ea238db543cd7e272",
+        "dest": "013_fontLiberation.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/magrittr_2.0.5.tar.gz",
+        "sha512": "83f38905cc50c09a99820037570702281f06ee80fbe02d6197b6648faddebbdd74e9acb3b69b76bd3c923ce57589919c325c4c24531059f9e252abfce8f7c293",
+        "dest": "014_magrittr.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/otel_0.3.0.tar.gz",
+        "sha512": "33102f99660a219b94810c721603c07797282acea531e295ce72b7ee7eaf6d8c3e26681b338ba9eba678615b1ccb282c74b918e0c789cbede3747a79facecba7",
+        "dest": "015_otel.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/praise_1.0.0.tar.gz",
+        "sha512": "a845178cac442608686df3111f2f985b2fe740287bc1367fb74aa9506a5c42a48bf64d1c44f30c9a38766123d6c9c033ae7b74d130dbae4341662646b39ee1c2",
+        "dest": "016_praise.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/rappdirs_0.3.4.tar.gz",
+        "sha512": "6a8d9937ad20b5a1a864c5e99a739e4e5cf170159a4d9242de5d9765ecc5c7e207238909bdac22c64be6f43a9e608390ce174ade955a27f84c111ed98793c0d2",
+        "dest": "017_rappdirs.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/rprojroot_2.1.1.tar.gz",
+        "sha512": "7ea5b4dfee7a74ccd8b8e6ab3d8351625a1123451c182f4f52916f909f6f831a089464b446e25be61537acfa3566e791dfc5bf3d09002d63aedb8990beded13d",
+        "dest": "018_rprojroot.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/sys_3.4.3.tar.gz",
+        "sha512": "55c7f4a5b70043a53d6e75577084e785ba5726a7976bed2b184ae78490cb33b112098c6ea5c46dc0f7eedafd5d4f0f23536bb3b164a4ce4df835a62509c5f785",
+        "dest": "019_sys.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/utf8_1.2.6.tar.gz",
+        "sha512": "fd323b25b74cb4b8716b7e603a61a8a80de3be893af321f7efc5f2bbc7ccf93347c0270bda7715393f5a34aaa46b97e998813c563ad35e2f89ab2f802c29d320",
+        "dest": "020_utf8.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/uuid_1.2-2.tar.gz",
+        "sha512": "06dce9d679c4a6d1c2faf8582351f5503d2dbcc3e127e8552edb702e7482d622e0dabbc388eecc302bdcf8ef39c3c41924af189718046a5b42f6fe5857fa6968",
+        "dest": "021_uuid.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/viridisLite_0.4.3.tar.gz",
+        "sha512": "881797c32136a904581b015db9a2c44ba5de152654b110bba0287817ad68042fd3e2a9d6b9e2aa8d0269b120c2776cd0204fb0b921b5e01a83c9a81b951ea050",
+        "dest": "022_viridisLite.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/xfun_0.63.tar.gz",
+        "sha512": "f1d6dd8a4aab487c7bd440bf84560406f13ca150192b06542dbc9e5152afd1dc745d64cbe766b4a1903e05e7a991ed16748ecf5515b7551ab6e5390d24c396ea",
+        "dest": "023_xfun.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/yaml_2.3.12.tar.gz",
+        "sha512": "54c2b28951e4dc9e813e777e01b9e2e1085a80c78db2f165b692b0b4f83cd0693390e9335307451959ed40f8bc2b63895a21788421919e9703c667f0c756ec6a",
+        "dest": "024_yaml.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/Rcpp_1.1.2.tar.gz",
+        "sha512": "3ec872868618b345468b04cecf9d13b6f39d6853db7cc4907752900a2391b635e76a6bcce0d941b3f70b99cfc0bc7b730c0d8596d8dd4e523ce5526c350b258e",
+        "dest": "025_Rcpp.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/S7_1.0.1.tar.gz",
+        "sha512": "adeb920a1f38293c5107cff45c3e84962d1cde21147483cdd5b151fcbd56f68987e4de95b09f4c52b2ff89e3da860726beb0b8b24d55ee58671edaab522b5867",
+        "dest": "026_S7.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/askpass_1.2.1.tar.gz",
+        "sha512": "235c9adf8aad9f1efe1f372c7c5c92c7e93f69072d055ea8ed78fd768f048b5f80e7fbea0a5bc0eeea77013acf0e92483bbed0dd208e2f4d9adaaa1348416def",
+        "dest": "027_askpass.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/cli_3.6.6.tar.gz",
+        "sha512": "040944b4cabb1e838a4b43142c83bc3fe721a34b8d3b9ff25ac806ccb14c91925c289b46533e5d336084d86ce5b673a39297b9fe68b7198fc2aeb3c6158162e5",
+        "dest": "028_cli.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/crayon_1.5.3.tar.gz",
+        "sha512": "49242b0e40bfa9d56aff3ca163dcaa0b1b4d8f8d71093e9060ba7416751bc30fb695ad36247ba3e3c895acbba103ebd8179f3e9b6ceda691c872bc56d71f110b",
+        "dest": "029_crayon.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/data.table_1.18.6.1.tar.gz",
+        "sha512": "e0982e04cd829e5d0c50272d6f901adb8f69611930a91d9a6352a49311f15db43207af5a5cb366860347dbe94fa3b7113903ff2b3983312e7e2be0208dc0932f",
+        "dest": "030_data.table.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/digest_0.6.39.tar.gz",
+        "sha512": "0523410956fc43ad68ac339621f7bc526e2075c8e6ee24c68027e9f625d90200da8724dab7e9558c2d38fbcd1a198b27387d74aa5525e7267b0c6e6d3c638e82",
+        "dest": "031_digest.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/fontquiver_0.2.1.tar.gz",
+        "sha512": "a6b21d9e7134d89859b43b1bd6e92c040e38d1cd2184decc7e8897442f8f9c209c77c19041d533972a16c9e9d7d5c6cebb47d682f5555a872ab95bc2fca8a614",
+        "dest": "032_fontquiver.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/fs_2.1.0.tar.gz",
+        "sha512": "8f3fb2ba5788c7b406225c682b4145f318de02c420f7c149c5ad6494314780037800e7707c89ff67449e596d6e2328adc0f78d1208909143b240a445eeaac509",
+        "dest": "033_fs.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/generics_0.1.4.tar.gz",
+        "sha512": "8e9fad26dc84d93e0f4aa9789010cb507be2ab629ea3633d7bc8ffc4bda741d3f13ec182b66176217eaff251f15ca7481bc30aaa0f46456401634366d9f22b80",
+        "dest": "034_generics.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/glue_1.8.1.tar.gz",
+        "sha512": "a1f8627f46f0aec4c1f3e5c1f77fa81af02afcc76135684ec2052e9d6c1c42f3c0424f4690af9bec1c0d71d60d2d6d247e78f0967c019ababfcf3b62448e41d2",
+        "dest": "035_glue.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/highr_0.12.tar.gz",
+        "sha512": "b82041d9b0546bee23dffbd2225c110013b907a616cfb4719003f54eb1aceb5cf8ed1eecc4696fda143d57c698a725631956c51b3b0d1a451f02286e5bbe2b01",
+        "dest": "036_highr.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/jsonlite_2.0.0.tar.gz",
+        "sha512": "c5349d17d7293ec9082a149756d205055f43305ab0b016dd70e22e2d057dd73e01ac3579327d3beeaec197753b17d5301eabd3f8e355931f1ba75a66a17b7887",
+        "dest": "037_jsonlite.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/labeling_0.4.3.tar.gz",
+        "sha512": "11d6b8cbf530b76caad09c6125960a361db456aaaa7147d12f4b87c74803e19a5cd9a72e581540f02599b418c5c00104720862b1a59ec68c324ca7c5313f2c2d",
+        "dest": "038_labeling.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/mime_0.13.tar.gz",
+        "sha512": "07806c091b00b89c7b0d4ae156d85c41fbec2938e76c57f326fdb3218d0560461581a19d15de9561082886be29b164db60fe180e0f9d31acd647bf4538af9f3f",
+        "dest": "039_mime.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/pkgconfig_2.0.3.tar.gz",
+        "sha512": "cfd62d0ecca64c5def16aaa313720d2eee558898d5b69dba4a2c378a44d46a04ec587f10fc352cc5ea0f9aed89abe08a05d645da24e4a2e17f9902f797ca3e81",
+        "dest": "040_pkgconfig.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/ps_1.9.3.tar.gz",
+        "sha512": "a597d02663f56c5a205c93176fa165357d7e5fe091154f9f3795bf42a733285d8d3b335efb55f39d07955335100362194dc0183d32da7243403e36f7e8c525fe",
+        "dest": "041_ps.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/remotes_2.5.0.tar.gz",
+        "sha512": "9ab8dff119bd30cde8ad650b1a0ab4deaa94015110ccbe20e8b1d8ff79cfe4e5ee5910b19df953839bef653975dcd3ceea84416f5b8b1313bfd91468a6cf575a",
+        "dest": "042_remotes.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/rlang_1.3.0.tar.gz",
+        "sha512": "e2c639286c563fbd8d97b792c89488cca34ba34645f3d7f1a9d9e4a7ae17e7fff7b533239574494c040309fc74e8b723f901776983c6df78d2d6da3102381ecb",
+        "dest": "043_rlang.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/stargazer_5.2.3.tar.gz",
+        "sha512": "b83a58b74af0c7a305a206e9629ec54d18f7cafbb6847a9f91651234af1c36fd9d100940e2902865193ef31458f3db7fe180c5b594c04c6b2eaca1d1dc27ca24",
+        "dest": "044_stargazer.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/stringi_1.8.9.tar.gz",
+        "sha512": "bfb1f0d09caebf771fa6dedba67f3420d57b4a7ba191d0de1a96cbe837fd6d26290c02a47988647be755616b7e2a84124ec18cf756b30cbb07194f94dfc9ccf5",
+        "dest": "045_stringi.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/tinytex_0.62.tar.gz",
+        "sha512": "363a8c6bcd4b03f0ed2eadcb71f2ac1952ccd2d42fce6a69bb1054bcfd4401f212f471de94d587f4e50d2ce5ade369fbb3c939b8cf3b1ef0c7d4ee25211c2a5a",
+        "dest": "046_tinytex.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/withr_3.0.3.tar.gz",
+        "sha512": "19cca52178274fe3734d8581536136a4f16cd6b64dd579cbedb1dbe9cf0526df62ef81df84fb8313bddde7c566c76c7539516b3c3d9d9b7b8ff48baade9a238b",
+        "dest": "047_withr.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/xtable_1.8-8.tar.gz",
+        "sha512": "058bdd72a38eee5b17f26ab96f723e1df669973d8082980b20389b68a394b4c1ce4236813e2419695d65f28c659752ea2372a191a83601a317b5262936c0187d",
+        "dest": "048_xtable.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/RInside_0.2.19.tar.gz",
+        "sha512": "2557ef01f44c06401952c2089bdc4b2f3f53540573c3471d1c3bb022f79efcd3a7e92fb7f6c4ec5e2aa6f1d99fa62c00dba0426870a4bea24d6d039c13157a4b",
+        "dest": "049_RInside.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/RProtoBuf_0.4.28.tar.gz",
+        "sha512": "d411718e1cccedd3f252b6aee2ba9fef4d836dacc75adfa2058fcec41e804d30725f0e3a2b58b5bf4ec898a530fc52b8cfd7de56ea9699d7a7b19864b1557429",
+        "dest": "050_RProtoBuf.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/cachem_1.1.0.tar.gz",
+        "sha512": "6175123a43a9707dfb14b7e00dc09696c00713ded2c400ac1a5f0e4bfe8ae07cfa06e9714e197d7a58e5ce1ab3a46f00b3abf5aa05e0a7d93d23ccb6802c89f8",
+        "dest": "051_cachem.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/desc_1.4.3.tar.gz",
+        "sha512": "c2e063a45e4fd794265db1ee455a0dce89510ae90009009171a60abcd3f7e6ead69b6bf8f45eb7e4d2f83a5a14ca48df27108cdacadd1c37f641c89e9e18afcc",
+        "dest": "052_desc.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/diffobj_0.3.10.tar.gz",
+        "sha512": "3c003442c3ed43b0ad49b5f94a6951fb99a00f92d656e064b43f596526e9b24a20ec36a8363452f3ce69fc8662aff64857e8300bd443791d4a98d5e5d83540d2",
+        "dest": "053_diffobj.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/htmltools_0.5.9.tar.gz",
+        "sha512": "c26d0c12ddff23eb8edfcf188a9b16d0866b765ce8e713764b7ce54ff1ad49405dbad6fb1dccd20084076225337fb9051cfd39acb00e3e3a9e9005b11a64c20f",
+        "dest": "054_htmltools.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/isoband_0.3.0.tar.gz",
+        "sha512": "f6686cb70f9e6af858e96697e100843334a7fb2d7d0cfc58d5f48036311648cf369875bf5b3aaab7a841e1f98cfe6e5f0db1de7e1f45018140a960887e39e98a",
+        "dest": "055_isoband.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/knitr_1.52.tar.gz",
+        "sha512": "1a585833ebd79b505d555416384a568acb16b4106bef8832823aaccaf4184bcbdebddc8d571d20352c4b4d638c86b3a2b436bd06f7b732790616d51d36541e08",
+        "dest": "056_knitr.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/lifecycle_1.0.5.tar.gz",
+        "sha512": "e26085bcd8f7b8483b1cf20242508b0caf5952e933546e9f05f99cdcb8fc777b2256dd58476fcbd2946ff2f6674bbf1574586634341a46777b4d0e59ef6ccb14",
+        "dest": "057_lifecycle.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/openssl_3.0.0.tar.gz",
+        "sha512": "c39860529553e72729f9e10171e4629ac53b23e1a6204dcd076e831c781e543e5fbb863f5f52299d06cec3b019345f0a589f1c12cdaa28292d5c248ecd646e47",
+        "dest": "058_openssl.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/processx_3.10.0.tar.gz",
+        "sha512": "26f156cd4fb1bc3f4de413ea506bf4205d78907bfd5546af44aaa091351891b663705bebdf2855d7d8179e148a0b780f8a484e5cb49720703e76cfbc06a88637",
+        "dest": "059_processx.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/xml2_1.6.0.tar.gz",
+        "sha512": "497387cda5546c4571fe6cb280377e5e11b92e53e40a3e6df343590ec73ef8a4e1e0e378ebddd7fbe45b8133064063798293c93d00d7e08e29162145330330a5",
+        "dest": "060_xml2.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/zip_3.0.2.tar.gz",
+        "sha512": "0a586f8474fee31276ecd1e35c2bca08cd3d86aa06dddded6de0844b7fb61c406d701c46678b465fe806757c0c74eb75f9d03464c12e7b383fb944623e30f738",
+        "dest": "061_zip.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/callr_3.8.0.tar.gz",
+        "sha512": "b74f83007ded60d1a87dfea319ada01d87ec45247124137bd7a05a00815971e605509cf6a970c7c8e6f34e3f07ad56892f3db6b34b7184ace537f8b52cff39c8",
+        "dest": "062_callr.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/fontawesome_0.5.3.tar.gz",
+        "sha512": "a0ca9bae027ee50dd2cf6195ada99c755eb8152f93bd1faacc63d312908232bf78e7da8aae94a6410e216b73b16c38d5ee36c50d9af6d24575d9a2ce2c717f0d",
+        "dest": "063_fontawesome.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/gtable_0.3.6.tar.gz",
+        "sha512": "8cd6e1f0f9034839885ce115deb6a868803b4006dc24dc70aa23b7a382ad6ba886a20ba6d5a3ac2d89ace248d33f8c138b8ce407b2a1d1bd741318b227dbc00f",
+        "dest": "064_gtable.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/jmvReadWrite_0.4.15.tar.gz",
+        "sha512": "be46472842e93dd48929f29d800e5b24dce4553209c274902123cfc3b17a010643048be4ba63bf000a36d11a12e7e790ab065597b431384e6e23ac42036a6116",
+        "dest": "065_jmvReadWrite.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/jquerylib_0.1.4.tar.gz",
+        "sha512": "ea537b5a5b15c9f4334e17240fd33734c5ffe9083a913a9248ccc03a617fa2b67b6a1858c886aff3b8a70dbe8e81bac8a550906b851b5309a9363118a20277f1",
+        "dest": "066_jquerylib.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/memoise_2.0.1.tar.gz",
+        "sha512": "4a4548fbee29404a11217d25b9db095241de11eab0b864a4c330e976ab8517013b39f3c472f58b7f432a6f91f0bd7c7e6a74651d1ee6b4b6fa27a3f870f33473",
+        "dest": "067_memoise.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/openxlsx_4.2.9.tar.gz",
+        "sha512": "f85b7768ae1e2f4be29a7616b97ca84a34abc19782b15447111019716754f8babed69ca2cd8f7fca0a7edbe715ac6422fa868b6e6eb6d3268de2e52e6f549ac7",
+        "dest": "068_openxlsx.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/sass_0.5.0.tar.gz",
+        "sha512": "021fc4f8f92af945a41f21049b370028b8221c2ace849305cef59e2783ee2edbf70e34eb5f07d565bc52228bee49698a98e35328668e42879b864ce40eec6761",
+        "dest": "069_sass.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/scales_1.4.0.tar.gz",
+        "sha512": "ca9383a8b2f87e0b42ae60151352f732ef3bb611efbb55cfe9694b5624b048d00b796549e84dc0ad28212021a6d0a2cab8f5ac1d3706e2febc6756169aef9bf8",
+        "dest": "070_scales.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/systemfonts_1.3.6.tar.gz",
+        "sha512": "b255061d7b5f160051abf6cc8e2a27dcc83c414dcd3bf465b60a7497f56831247e739abc98ef896c146240025ed7cf9a48449177b989e8f31069e2b598bf45a1",
+        "dest": "071_systemfonts.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/vctrs_0.7.4.tar.gz",
+        "sha512": "d0ffde49957358b89925500517537dc520b9ff64583201e3a39898f25de12c1550223b52155f0bbe8661ff1b85f19000b027ea2b5466713ba331c959d1e678ba",
+        "dest": "072_vctrs.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/waldo_0.6.2.tar.gz",
+        "sha512": "4ef465ce185f01ebfe0c2446977498662138feb45ab2dab5352f30a0c619b0097bd3c254b50f300cea4e7b78fe78176b068b9c7420b50de6bb87946b23d0b890",
+        "dest": "073_waldo.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/bslib_0.12.0.tar.gz",
+        "sha512": "355bc7352d76cab1f1af9b49fa3b779c6913d39648c2bd0e4584cd0ff96aa981ea4c46aa701b9160793687a53b532bdd9e3ae42f090df8b5624fe41af86b61ad",
+        "dest": "074_bslib.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/gdtools_0.6.0.tar.gz",
+        "sha512": "68655b5b1b169219f37ceeba5e38a9d609937bc6b1108781428a64cf905997b1272da5ce481afee5fb7dfd29186d724b88e39bf78798e49af0205a12a22110aa",
+        "dest": "075_gdtools.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/ggplot2_4.0.5.tar.gz",
+        "sha512": "223533b65952bdf28bcba544eac95edd0f227ec391e0e574308e275d437a66b4a905f40f9874ba5959e9521b0e479209d857736d8e201ec1fa8768020ed6b6f6",
+        "dest": "076_ggplot2.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/pillar_1.11.1.tar.gz",
+        "sha512": "5d575b6d03c687665c2191fc3a3db53f61cfb1dc2b551870803d490d5bed924188ccb5b45af0a49e7ac014c3e99de613a405273f4a61e40e69e14f11aa6ad691",
+        "dest": "077_pillar.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/pkgbuild_1.4.8.tar.gz",
+        "sha512": "fba41bfca7014497913eb1ddd125fa9d815f721f80205515d8c6e41adca4a7c0381fd0425786db0a8527223e4c4719e7a90da9437056a4f98d27f7a97c4eaf86",
+        "dest": "078_pkgbuild.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/purrr_1.2.2.tar.gz",
+        "sha512": "294c7f7b335f399dbc2bdc06dcf2204378564181ca92a6af8afd25023b345ff6cc8f471d401ce5c7007d9a0b612835699bccbe5e3729008dd1b0a13f3ff8c09b",
+        "dest": "079_purrr.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/stringr_1.6.0.tar.gz",
+        "sha512": "c151b8a3ed24e390518f5d2da3302ff0410720ec78f3af221336a6eae0295469dfe778ca9f86ab1faf273db7584d936c8bba0327f92ece0df892e9c7c3ff56e5",
+        "dest": "080_stringr.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/textshaping_1.1.0.tar.gz",
+        "sha512": "2b10f38fae26388eeae5f413ebdb3e8613ae4181ab52091ebbdc42e5ec643027efda1151b21584aae7e2480c94a9bf962d51b4d4189b47e49cb62f17b15385f3",
+        "dest": "081_textshaping.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/tidyselect_1.2.1.tar.gz",
+        "sha512": "c2b9e01f74323ca2c08da067265936df1b1e48f8b0ce900c11ab8847e0bfbc68de3398ce4d35d362be92940737c133da6b6271281c1f99f1666f808534a77dcc",
+        "dest": "082_tidyselect.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/pkgload_1.5.3.tar.gz",
+        "sha512": "9aea3046e0b2d6c95be2aabae65deaedda002fa059a3186ac533e1568b433fd09a439a7c6945cc87db85848502fbbaa7f741f9bee4f97dc26f863988673079fc",
+        "dest": "083_pkgload.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/ragg_1.6.0.tar.gz",
+        "sha512": "bcfe68fec0bc8539cf54f89a3f52cc1051199d1b07605bff12be1a4306a4c152b16d7c4bfdfadc67e69a9a93e847037deaa02c8f7973e4ea3e16a0086fff89d5",
+        "dest": "084_ragg.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/rmarkdown_2.32.tar.gz",
+        "sha512": "6d2192453100c678e8734e3e926860dc8527009de51ce32fbb60c13e1722b4a03a80c8938426ed06243a4a5f3419531350321c204b0d0079eaab303d05bb5efc",
+        "dest": "085_rmarkdown.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/tibble_3.3.1.tar.gz",
+        "sha512": "4ce684ba6198b024290a8c8a6362617f4a6ee85ce457189dbe38d159700d5b297cd30edd3fc97d4f73adff35e871f6b3c11213526f5a51c8a11752bce82996b0",
+        "dest": "086_tibble.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/dplyr_1.2.1.tar.gz",
+        "sha512": "2364705530d9f3715a06ee2d8dd41718dd495d5d554f3c3e06502f60eb345e182a1a4126814aaac8ac9144a5ced62ffd8e53ada47ff56031bcd3987f1a3c43b5",
+        "dest": "087_dplyr.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/testthat_3.3.2.tar.gz",
+        "sha512": "d7d085bf9b38a4cbc01f81b2a0dcde118c041070cee9ba80800d0164d3132de73c8debf92aa56399d6f89cb5ff9ffa1efed4fbc83a9712041ac3e6128c96e7d2",
+        "dest": "088_testthat.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/tidyr_1.3.2.tar.gz",
+        "sha512": "03480a20a1974693dcec9a7dd9f6337a059e6800302c0e15d9810209788a30320347bc2a5e58de8152117fa2e90ce60c0d5608f27c59be19d6f8b8318df09591",
+        "dest": "089_tidyr.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/broom_1.0.13.tar.gz",
+        "sha512": "6bc965438ff873189af5c152492250db101561e14afe2a347bd2c21d84337cd6a020a86b7336d797a86dc3e0bb62c23994f81e0f83142d21c1d736c1b45b448e",
+        "dest": "090_broom.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/officer_0.7.9.tar.gz",
+        "sha512": "c20ed627ff20b5647325b8b603ccf8da237fa3a15f6fbd501f89efca012bf6371c31acd9489a318cc82b95ed299e48186173d9602d5cb725fd766e70a1b1c932",
+        "dest": "091_officer.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/flextable_0.10.5.tar.gz",
+        "sha512": "7abed2c6489814afc8fa14f8dc8e272ad3ddb1956121036d64a9871eab3859fac9da7d4bb12b63d003b51b63557d958cf69a41b4a04d19b033819433119656ec",
+        "dest": "092_flextable.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/rvg_0.4.2.tar.gz",
+        "sha512": "d9995c95c85dc0669477e3b29e86b9c0647dd5b574b70f2713105e0cc8a4217469ed6c8639115beffa770eba6c4aed10af043e125ed33ed058855c8d9971d1e4",
+        "dest": "093_rvg.Rpkg"
+    },
+    {
+        "type": "archive",
+        "url": "https://packagemanager.posit.co/cran/2026-12-15/src/contrib/export_0.3.3.tar.gz",
+        "sha512": "a19e567ebd57d1b89288408f1169b77956a35c89ce5bb0f92a19029319f4081f454be2fa3bc96b8b21036feff42f0ae044cd41cc9560ae36e4c57ff2bf243c13",
+        "dest": "094_export.Rpkg"
     }
 ]
