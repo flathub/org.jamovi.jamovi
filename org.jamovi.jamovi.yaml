@@ -16,7 +16,8 @@ rename-icon: jamovi
 finish-args:
   - --share=network
   - --share=ipc
-  - --socket=x11
+  - --socket=wayland
+  - --socket=fallback-x11
   - --device=dri
   - --filesystem=home
   - --env=TMPDIR=/var/tmp
@@ -230,8 +231,8 @@ modules:
       - cp -r locales/   /app/bin/
     sources:
       - type: archive
-        url: https://github.com/electron/electron/releases/download/v25.3.2/electron-v25.3.2-linux-x64.zip
-        sha512: 6a1af90665d67d5d7f94c491dc8fb68213a0d276127c54a130172d5009160ef1005258434dde62bc888189ac7ef57905e29d90842f38badf8ad423b09c37cece
+        url: https://github.com/electron/electron/releases/download/v43.10.0/electron-v43.10.0-linux-x64.zip
+        sha512: 0b766b9c38470941eab2f759a6132d0b62887d8821b66d1e1678afc6f97ea53d294529e6b46a4570a009b57dddb5fd4a1cb955c8f0babdeb2558f45a998e6370
         strip-components: 0
 
   - name: electron-arm64
@@ -249,8 +250,8 @@ modules:
       - cp -r locales/   ${FLATPAK_DEST}/bin/
     sources:
       - type: archive
-        url: https://github.com/electron/electron/releases/download/v25.3.2/electron-v25.3.2-linux-arm64.zip
-        sha512: 24e06513df2357266ff3f169291eb12d2265f2cbc2c8509833389aea3e62d0f60da6295f3233bc5423e4fdcbc807e47ecabeadd50f332909b92b36593e18c72f
+        url: https://github.com/electron/electron/releases/download/v43.10.0/electron-v43.10.0-linux-arm64.zip
+        sha512: a58d59c67960dbfeed17478ffc397ea729f47f9d4cde4afdbf01ff2dcd1a7cd9a6ee6048db9e0a23babee38bc47efe24abbb15b3a33978bc10d2c18d27fff245
         strip-components: 0
 
   - name: zypak-chrome-sandbox
