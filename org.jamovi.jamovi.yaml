@@ -47,7 +47,7 @@ cleanup:
 x-jamovi-source: &jamovi-source
   type: git
   url: https://github.com/jamovi/jamovi.git
-  commit: 5e831207c3a099ecf5642e04ff92f77dee3fd73a
+  commit: 0637f880054f7d199b3e65af3438d88ef9201a6f
 
 modules:
   - name: boost
