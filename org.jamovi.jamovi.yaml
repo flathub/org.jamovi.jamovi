@@ -246,6 +246,7 @@ modules:
       - cp *.pak ${FLATPAK_DEST}/bin
       - cp electron ${FLATPAK_DEST}/bin/
       - cp -r resources/ ${FLATPAK_DEST}/bin/
+      - cp -r locales/   ${FLATPAK_DEST}/bin/
     sources:
       - type: archive
         url: https://github.com/electron/electron/releases/download/v25.3.2/electron-v25.3.2-linux-arm64.zip
