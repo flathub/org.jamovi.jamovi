@@ -105,13 +105,21 @@ modules:
       - /app/lib/R/doc
 
   - name: nlopt
-    # needed by nloptr (R package)
-    build-options:
-      cflags: -fPIC
+    # needed by nloptr (R package), which wants nlopt >= 2.7 via pkg-config
+    buildsystem: cmake-ninja
+    config-opts:
+      - -DCMAKE_BUILD_TYPE=Release
+      - -DNLOPT_PYTHON=OFF
+      - -DNLOPT_OCTAVE=OFF
+      - -DNLOPT_MATLAB=OFF
+      - -DNLOPT_GUILE=OFF
+      - -DNLOPT_JAVA=OFF
+      - -DNLOPT_SWIG=OFF
+      - -DNLOPT_TESTS=OFF
     sources:
       - type: archive
-        url: http://ab-initio.mit.edu/nlopt/nlopt-2.4.2.tar.gz
-        sha256: 8099633de9d71cbc06cd435da993eb424bbcdbded8f803cdaa9fb8c6e09c8e89
+        url: https://github.com/stevengj/nlopt/archive/refs/tags/v2.11.0.tar.gz
+        sha512: 72dfb5374f89f6a507f0a22317fd76b4fc26795d7868842e02dc67a76fbbaf04fb769cec7b366774f5d2a1ed0c2305878c9d82e0ef85e449f9350cdcaa58c262
 
   - name: gsl
     # needed by gsl (R package)
@@ -142,8 +150,8 @@ modules:
       - -DBUILD_TESTING=OFF
     sources:
       - type: archive
-        url: https://download.osgeo.org/geos/geos-3.14.1.tar.bz2
-        sha512: a5a27c34249a6b7fa8bc5d6d557f278bcc3a81ca188f9f543bee7afb6e47d9f8a545e676c5884c0651530bccd24eb929feaaf95cda8e73b033296073e6626f0d
+        url: https://download.osgeo.org/geos/geos-3.15.1.tar.bz2
+        sha512: fafc5fd3a222b5418ab312194c8285ec74d2d5965ae0bfc3da2c4d7a7d49bcb0a4a5d06fd8de3d2b77e43121c45830735eb1e666893d8ede82ddb4d8b2211013
 
   - name: PROJ
     # needed by sf (R package) and gdal
@@ -153,8 +161,8 @@ modules:
       - -DBUILD_TESTING=OFF
     sources:
       - type: archive
-        url: https://download.osgeo.org/proj/proj-9.8.1.tar.gz
-        sha512: f8d02a605ce409b63f2809ecceb941b6f7eaa9bd5197040c13a1fa930e5b8fc3e996110ad71a4c7c56fc5ba5251a2d9cade0b51bbbc12048276915b9f46ba93b
+        url: https://download.osgeo.org/proj/proj-9.9.1.tar.gz
+        sha512: ce315cdd36df061df6726c68a6440ab86b0edd813c32c9ff8ffe371af526416a79b39dd3928d89667b486b96dc7a02fced00f71f85712bb76aef2092f287942b
 
   - name: gdal
     # needed by sf (R package)
@@ -164,8 +172,8 @@ modules:
       - -DGDAL_USE_GEOS=ON
     sources:
       - type: archive
-        url: https://download.osgeo.org/gdal/3.13.0/gdal-3.13.0.tar.gz
-        sha512: 40a3d35c051dced32f83052a3210e049cfff686c155fc836eec80bff82f91055a2ee7a83f613426bea11100d8469bfcdb8a3b05a992156b32fca1854ab849734
+        url: https://download.osgeo.org/gdal/3.13.4/gdal-3.13.4.tar.gz
+        sha512: 33b4209be14af8fd41518dc4c100e566f39cb67758b11c166c7bd1fd90b0bc7eb99ae49080308f533fb00484877bddc4c2a2e47322525f594333c312f1d45016
 
   - name: xml2-config
     buildsystem: simple
