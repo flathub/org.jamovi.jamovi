@@ -1,9 +1,9 @@
 app-id: org.jamovi.jamovi
 
 runtime: org.freedesktop.Platform
-runtime-version: '25.08'
+runtime-version: '26.08'
 base: org.electronjs.Electron2.BaseApp
-base-version: '25.08'
+base-version: '26.08'
 sdk: org.freedesktop.Sdk
 sdk-extensions:
   - org.freedesktop.Sdk.Extension.node22
@@ -16,7 +16,8 @@ rename-icon: jamovi
 finish-args:
   - --share=network
   - --share=ipc
-  - --socket=x11
+  - --socket=wayland
+  - --socket=fallback-x11
   - --device=dri
   - --filesystem=home
   - --env=TMPDIR=/var/tmp
@@ -46,7 +47,7 @@ cleanup:
 x-jamovi-source: &jamovi-source
   type: git
   url: https://github.com/jamovi/jamovi.git
-  commit: 5e831207c3a099ecf5642e04ff92f77dee3fd73a
+  commit: 7af0240b3601040a3bd9e3b94ccee755dea6c81a
 
 modules:
   - name: boost
@@ -98,19 +99,27 @@ modules:
     build-options: {}
     sources:
       - type: archive
-        url: https://cran.r-project.org/src/base/R-4/R-4.6.0.tar.gz
-        sha512: 109d0141389583cc27e3e810e3cc029709e695cc411932564d9e88898a750ff8c1fae00abb3ab9714d85e591960aca81cd3da9cdfa07a7d810cd0a7be03ddeb1
+        url: https://cran.r-project.org/src/base/R-4/R-4.6.2.tar.gz
+        sha512: 6c6e5f14bb8b40290e24ad804666b18accc3bd63b240b2ffa872d4747474b967fa35fd1e9081c3eb6312730d5fd6340d59cfdd095badba2b07d5075034f7da1e
     cleanup:
       - /app/lib/R/doc
 
   - name: nlopt
-    # needed by nloptr (R package)
-    build-options:
-      cflags: -fPIC
+    # needed by nloptr (R package), which wants nlopt >= 2.7 via pkg-config
+    buildsystem: cmake-ninja
+    config-opts:
+      - -DCMAKE_BUILD_TYPE=Release
+      - -DNLOPT_PYTHON=OFF
+      - -DNLOPT_OCTAVE=OFF
+      - -DNLOPT_MATLAB=OFF
+      - -DNLOPT_GUILE=OFF
+      - -DNLOPT_JAVA=OFF
+      - -DNLOPT_SWIG=OFF
+      - -DNLOPT_TESTS=OFF
     sources:
       - type: archive
-        url: http://ab-initio.mit.edu/nlopt/nlopt-2.4.2.tar.gz
-        sha256: 8099633de9d71cbc06cd435da993eb424bbcdbded8f803cdaa9fb8c6e09c8e89
+        url: https://github.com/stevengj/nlopt/archive/refs/tags/v2.11.0.tar.gz
+        sha512: 72dfb5374f89f6a507f0a22317fd76b4fc26795d7868842e02dc67a76fbbaf04fb769cec7b366774f5d2a1ed0c2305878c9d82e0ef85e449f9350cdcaa58c262
 
   - name: gsl
     # needed by gsl (R package)
@@ -141,8 +150,8 @@ modules:
       - -DBUILD_TESTING=OFF
     sources:
       - type: archive
-        url: https://download.osgeo.org/geos/geos-3.14.1.tar.bz2
-        sha512: a5a27c34249a6b7fa8bc5d6d557f278bcc3a81ca188f9f543bee7afb6e47d9f8a545e676c5884c0651530bccd24eb929feaaf95cda8e73b033296073e6626f0d
+        url: https://download.osgeo.org/geos/geos-3.15.1.tar.bz2
+        sha512: fafc5fd3a222b5418ab312194c8285ec74d2d5965ae0bfc3da2c4d7a7d49bcb0a4a5d06fd8de3d2b77e43121c45830735eb1e666893d8ede82ddb4d8b2211013
 
   - name: PROJ
     # needed by sf (R package) and gdal
@@ -152,8 +161,8 @@ modules:
       - -DBUILD_TESTING=OFF
     sources:
       - type: archive
-        url: https://download.osgeo.org/proj/proj-9.8.1.tar.gz
-        sha512: f8d02a605ce409b63f2809ecceb941b6f7eaa9bd5197040c13a1fa930e5b8fc3e996110ad71a4c7c56fc5ba5251a2d9cade0b51bbbc12048276915b9f46ba93b
+        url: https://download.osgeo.org/proj/proj-9.9.1.tar.gz
+        sha512: ce315cdd36df061df6726c68a6440ab86b0edd813c32c9ff8ffe371af526416a79b39dd3928d89667b486b96dc7a02fced00f71f85712bb76aef2092f287942b
 
   - name: gdal
     # needed by sf (R package)
@@ -163,8 +172,8 @@ modules:
       - -DGDAL_USE_GEOS=ON
     sources:
       - type: archive
-        url: https://download.osgeo.org/gdal/3.13.0/gdal-3.13.0.tar.gz
-        sha512: 40a3d35c051dced32f83052a3210e049cfff686c155fc836eec80bff82f91055a2ee7a83f613426bea11100d8469bfcdb8a3b05a992156b32fca1854ab849734
+        url: https://download.osgeo.org/gdal/3.13.4/gdal-3.13.4.tar.gz
+        sha512: 33b4209be14af8fd41518dc4c100e566f39cb67758b11c166c7bd1fd90b0bc7eb99ae49080308f533fb00484877bddc4c2a2e47322525f594333c312f1d45016
 
   - name: xml2-config
     buildsystem: simple
@@ -230,8 +239,8 @@ modules:
       - cp -r locales/   /app/bin/
     sources:
       - type: archive
-        url: https://github.com/electron/electron/releases/download/v25.3.2/electron-v25.3.2-linux-x64.zip
-        sha512: 6a1af90665d67d5d7f94c491dc8fb68213a0d276127c54a130172d5009160ef1005258434dde62bc888189ac7ef57905e29d90842f38badf8ad423b09c37cece
+        url: https://github.com/electron/electron/releases/download/v43.10.0/electron-v43.10.0-linux-x64.zip
+        sha512: 0b766b9c38470941eab2f759a6132d0b62887d8821b66d1e1678afc6f97ea53d294529e6b46a4570a009b57dddb5fd4a1cb955c8f0babdeb2558f45a998e6370
         strip-components: 0
 
   - name: electron-arm64
@@ -246,10 +255,11 @@ modules:
       - cp *.pak ${FLATPAK_DEST}/bin
       - cp electron ${FLATPAK_DEST}/bin/
       - cp -r resources/ ${FLATPAK_DEST}/bin/
+      - cp -r locales/   ${FLATPAK_DEST}/bin/
     sources:
       - type: archive
-        url: https://github.com/electron/electron/releases/download/v25.3.2/electron-v25.3.2-linux-arm64.zip
-        sha512: 24e06513df2357266ff3f169291eb12d2265f2cbc2c8509833389aea3e62d0f60da6295f3233bc5423e4fdcbc807e47ecabeadd50f332909b92b36593e18c72f
+        url: https://github.com/electron/electron/releases/download/v43.10.0/electron-v43.10.0-linux-arm64.zip
+        sha512: a58d59c67960dbfeed17478ffc397ea729f47f9d4cde4afdbf01ff2dcd1a7cd9a6ee6048db9e0a23babee38bc47efe24abbb15b3a33978bc10d2c18d27fff245
         strip-components: 0
 
   - name: zypak-chrome-sandbox
@@ -355,15 +365,15 @@ modules:
     buildsystem: simple
     build-commands:
       - pip3 debug --verbose
-      - python3 -m pip install numpy-2.5.2-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
-        scipy-1.18.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl --prefix=${FLATPAK_DEST}
+      - python3 -m pip install numpy-2.5.2-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+        scipy-1.18.1-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl --prefix=${FLATPAK_DEST}
     sources:
       - type: file
-        url: https://files.pythonhosted.org/packages/7b/44/59a1eb68e773c4098d107ef34a0dbdeca501d72ffcfbff9a7707343921ce/numpy-2.5.2-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
-        sha256: 29b86ff8a6cc556b47ec6b64b194815cc80e6bf5eedcc6cddfd65318cb0b4eee
+        url: https://files.pythonhosted.org/packages/c7/99/461bd36dbdfac6c1c53efa370bd55a83227542d0d118f1677dbf1a3dacd5/numpy-2.5.2-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+        sha256: 318b9a4c845dbea06708a29c84ee429cc3065048db34cdb799047643492050ee
       - type: file
-        url: https://files.pythonhosted.org/packages/41/48/6450ed9243315322bbc19ac57b9b70d66a20bf1d38d124c96bc4bf6af9ea/scipy-1.18.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
-        sha256: fdaf5ea890a6183d0565f51a61799d67081bd5b1cf03c5f4b3fd3732108625c9
+        url: https://files.pythonhosted.org/packages/6b/89/2a844506d49651e9aa1af6ef95b6bd8031cb1d5a4375edec6155037e04cf/scipy-1.18.1-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+        sha256: ac0333bdf38309aa3dcbe7e3fa7ea29e7a2c37c6ea306a757b700ded8e4596ad
 
   - name: python3-scipy-aarch64
     only-arches:
@@ -371,15 +381,15 @@ modules:
     buildsystem: simple
     build-commands:
       - pip3 debug --verbose
-      - python3 -m pip install numpy-2.5.2-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl
-        scipy-1.18.1-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl --prefix=${FLATPAK_DEST}
+      - python3 -m pip install numpy-2.5.2-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl
+        scipy-1.18.1-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl --prefix=${FLATPAK_DEST}
     sources:
       - type: file
-        url: https://files.pythonhosted.org/packages/29/f1/2a64a307d92c5d98f5255a4014eb43bb6103ee477087b61ecae44a3aa9b9/numpy-2.5.2-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl
-        sha256: 0aadf13b60048d501e05fa699efaf7734e2494f3498a4c2a5521d822640324f3
+        url: https://files.pythonhosted.org/packages/c4/3b/ecd49dd90033cceb2704d88ca905d4d7d89b0e8c739608754ffd325fa820/numpy-2.5.2-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl
+        sha256: 50e500dc868e9313530ce12ba470fe50ff3afe3d62993ed6eff652dacd555b65
       - type: file
-        url: https://files.pythonhosted.org/packages/e6/5f/4634e9d35c68496e4e34cb6946eafab044458e6cedab42b40b6588e475b6/scipy-1.18.1-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl
-        sha256: d416b16cccfd70fbf62400e84d0bb2f4e6af519a45557f1692c749b37f14b315
+        url: https://files.pythonhosted.org/packages/0b/56/030af62bea3cf878e0028515dff78c123b01633606a879b63f42d2db99cc/scipy-1.18.1-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl
+        sha256: 2d3ab0e8c69a17dd3559eab8cbb88f258e285c94d572c2719033f90f83290c89
 
   - name: jamovi-server
     buildsystem: simple
